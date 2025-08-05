@@ -29,7 +29,13 @@ Train a UNet model that colors polygons based on input polygon images and specif
 - Potential improvements: using FiLM conditioning, augmentations, or larger UNet.
 - Dataset augmentation could improve generalization.
 
+## Model Weights
+- You can download the trained model weights (best_model.pth) from the following link:
+➡️ [Download from Google Drive](https://drive.google.com/file/d/1yT90PZ32fci9ZcM9Wnwc2AJbvfTd3h7K/view?usp=sharing)
+
 ## How to Run
 - Train script: `train.py`
+- To test images run the code in Inference.ipynb
 - Inference notebook: `inference.ipynb`
-- Wandb project: [link to your wandb project]
+- Wandb project: [https://wandb.ai/vamshigaddi18-cvr/polygon-colorization/runs/cwm643g2]
+
