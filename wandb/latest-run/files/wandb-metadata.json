@@ -1,0 +1,36 @@
+{
+  "os":  "Linux-6.1.123+-x86_64-with-glibc2.35",
+  "python":  "CPython 3.11.13",
+  "startedAt":  "2025-08-05T16:51:45.849179Z",
+  "program":  "/content/polygon-colorization/train.py",
+  "codePath":  "train.py",
+  "codePathLocal":  "train.py",
+  "email":  "vamshigaddi18@gmail.com",
+  "root":  "/content/polygon-colorization",
+  "host":  "da8b06251c51",
+  "executable":  "/usr/bin/python3",
+  "cpu_count":  1,
+  "cpu_count_logical":  2,
+  "gpu":  "Tesla T4",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "120942624768",
+      "used":  "45372063744"
+    }
+  },
+  "memory":  {
+    "total":  "13608370176"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "Tesla T4",
+      "memoryTotal":  "16106127360",
+      "cudaCores":  2560,
+      "architecture":  "Turing",
+      "uuid":  "GPU-d0e16297-7f88-d20a-2c66-82941968d8bb"
+    }
+  ],
+  "cudaVersion":  "12.4",
+  "writerId":  "um9m2t4fnwjvhz6upmt4lhus17taex83"
+}
